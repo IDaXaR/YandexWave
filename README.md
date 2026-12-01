@@ -6,7 +6,7 @@
 
 
 
-\[!\[GitHub Release](https://shields.io)](https://github.com)
+\[!\[GitHub Release](https://shields.io)]([https://github.com/IDaXaR/YandexWave/releases/tag/v1.0.0])
 
 \[!\[License: MIT](https://shields.io)](LICENSE)
 
@@ -116,7 +116,7 @@ pyinstaller --noconsole --onefile --name "YandexWave" yandex\_wave\_bridge.py
 
 \* \*\*Privacy first:\*\* Runs in private browser mode without storing session cookies on disk, and automatically terminates when World of Warcraft exits.
 
-\* \*\*Download:\*\* Grab the latest addon archive and `YandexWave.exe` from \[Releases](https://github.com).
+\* \*\*Download:\*\* Grab the latest addon archive and `YandexWave.exe` from \[Releases](https://github.com/IDaXaR/YandexWave/releases/tag/v1.0.0).
 
 
 
