@@ -4,9 +4,6 @@
 
 Нативный внутриигровой плеер **Яндекс Музыки («Моя волна»)** в стиле интерфейса World of Warcraft (WoW: Forever / Classic+). Управляйте воспроизведением, переключайте треки, регулируйте громкость и смотрите название текущей композиции прямо в игре, не сворачивая клиент.
 
-[![GitHub Release](https://shields.io)]([https://github.com](https://github.com/IDaXaR/YandexWave/releases/tag/v1.0.0)).
-[![License: MIT](https://shields.io)](LICENSE)
-
 ---
 
 ## ✨ Возможности
@@ -23,7 +20,7 @@
 
 ## 🚀 Установка и запуск
 
-1. **Скачайте релиз** со страницы [GitHub Releases](https://github.com).
+1. **Скачайте релиз** со страницы [GitHub Releases](https://github.com](https://github.com/IDaXaR/YandexWave/releases/tag/v1.0.0).
 2. **Установите аддон:** Скопируйте папку `YandexWave` в директорию модификаций вашей игры:
    ```text
    _forever_\Interface\AddOns\YandexWave\
