@@ -1,0 +1,6 @@
+build/
+dist/
+__pycache__/
+*.spec
+*.ico
+.wow_yandex_music_profile/

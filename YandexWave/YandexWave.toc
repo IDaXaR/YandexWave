@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: Yandex Music: Моя волна
+## Notes: Нативный плеер Яндекс Музыки (Моя волна) в стиле WoW
+## Author: IDaXaR
+## Version: 1.0
+## SavedVariables: YandexWaveDB
+
+YandexWave.lua

@@ -1,0 +1,4 @@
+pywebview
+pillow
+pystray
+pyinstaller
