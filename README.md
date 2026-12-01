@@ -13,8 +13,7 @@
 * **Живой трек-лист в окне аддона:** Название текущей песни и имя исполнителя отображаются внутри плашки плеера в реальном времени.
 * **Автономность и безопасность:**
   * Не взаимодействует с памятью процесса `Wow.exe` (полностью безопасно для любых серверов).
-  * Работает в режиме инкогнито (`private_mode`), не сохраняя пароли и куки-файлы аккаунта на диске.
-  * Прячется в системный трей (рядом с часами) и **автоматически закрывается** при выходе из WoW.
+  * Прячется и **автоматически закрывается** при выходе из WoW.
 
 ---
 
@@ -34,7 +33,7 @@
 
 ## 💬 Команды в чат (Slash Commands)
 
-* `/ym` или `/wave` — открыть / закрыть окно плеера.
+* `/ym` — открыть / закрыть окно плеера.
 * `/ym login` — показать / скрыть окно авторизации Яндекс ID.
 * `/ym config` — открыть настройки аддона.
 
@@ -57,5 +56,4 @@ pyinstaller --noconsole --onefile --name "YandexWave" yandex_wave_bridge.py
 **YandexWave** is a Blizzard-styled World of Warcraft addon paired with a lightweight Windows tray companion that lets you control **Yandex Music ("My Vibe")** directly inside the game UI without Alt-Tabbing.
 
 * **Safe by design:** Zero memory reading or DLL injection. Uses screen-space optical telemetry and Windows Media controls.
-* **Privacy first:** Runs in private browser mode without storing session cookies on disk, and automatically terminates when World of Warcraft exits.
 * **Download:** Grab the latest addon archive and `YandexWave.exe` from [Releases]([https://github.com](https://github.com/IDaXaR/YandexWave/releases/tag/v1.0.0)).
