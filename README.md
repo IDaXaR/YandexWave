@@ -20,12 +20,12 @@
 ## 🚀 Установка и запуск
 
 1. **Скачайте релиз** со страницы [GitHub Releases](https://github.com](https://github.com/IDaXaR/YandexWave/releases/tag/v1.0.0).
-2. **Установите аддон:** Скопируйте папку `YandexWave` в директорию модификаций вашей игры:
+2. **Установите аддон:** Скопируйте папку `WowYandexWave` в директорию модификаций вашей игры:
    ```text
    _forever_\Interface\AddOns\YandexWave\
    ```
 3. **Настройте режим экрана в WoW:** В настройках графики игры (`ESC -> Параметры -> Графика`) выберите режим **«Оконный (весь экран)»** (Windowed Fullscreen).
-4. **Запустите аудио-мост:** Запустите **`YandexWave.exe`** из любой папки (установка Python не требуется).
+4. **Запустите аудио-мост:** Запустите **`WowYandexWave.exe`** из любой папки (установка Python не требуется).
 5. **Войдите в Яндекс ID:** При первом запуске откроется окно Яндекс Музыки — авторизуйтесь в своём аккаунте, после чего окно само свернётся в системный трей.
 6. **Откройте плеер в игре:** Нажмите жёлтую кнопку с динамиком у миникарты или введите в чат **`/ym`**.
 
@@ -46,7 +46,7 @@
 ```bash
 cd bridge
 pip install -r requirements.txt
-pyinstaller --noconsole --onefile --name "YandexWave" yandex_wave_bridge.py
+pyinstaller --noconsole --onefile --name "WowYandexWave" yandex_wave_bridge.py
 ```
 
 ---
@@ -56,4 +56,4 @@ pyinstaller --noconsole --onefile --name "YandexWave" yandex_wave_bridge.py
 **YandexWave** is a Blizzard-styled World of Warcraft addon paired with a lightweight Windows tray companion that lets you control **Yandex Music ("My Vibe")** directly inside the game UI without Alt-Tabbing.
 
 * **Safe by design:** Zero memory reading or DLL injection. Uses screen-space optical telemetry and Windows Media controls.
-* **Download:** Grab the latest addon archive and `YandexWave.exe` from [Releases]([https://github.com](https://github.com/IDaXaR/YandexWave/releases/tag/v1.0.0)).
+* **Download:** Grab the latest addon archive and `WowYandexWave.exe` from [Releases]([https://github.com](https://github.com/IDaXaR/YandexWave/releases/tag/v1.0.0)).
